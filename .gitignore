@@ -1,0 +1,5 @@
+data/vector_index.pkl
+data/bm25_index.pkl
+data/temp_embeddings.json
+.env
+.venv
